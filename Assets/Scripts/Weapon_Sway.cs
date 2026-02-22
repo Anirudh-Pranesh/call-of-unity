@@ -23,8 +23,6 @@ public class Weapon_Sway : MonoBehaviourPunCallbacks
 	}
 	private void Update()
 	{
-		if (!photonView.IsMine) return;
-
 		UpdateSway();
 	}
 
